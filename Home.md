@@ -49,5 +49,6 @@ N — это общее количество человек, которые по
 
 Контакты: дискорд: venture_27ru_ttv, ТГ: @Abramov9AV
 
-
+Ссылка на необходимое ПО: 
+https://m-1-7-3w5hsuiikq-ez.a.run.app/en/downloads/?utm_source=github&utm_campaign=amnezia_button-readme-en-mirrow
 
